@@ -11,7 +11,7 @@ dependencies:
     sdk: flutter
   
   # BLE通信ライブラリ
-  flutter_blue_plus: ^2.3.15
+  flutter_blue_plus: ^2.3.16
   
   # BLE Peripheral（送信）機能
   flutter_ble_peripheral: ^3.2.0
@@ -34,7 +34,7 @@ dependencies:
   # 日時フォーマット
   intl: ^0.20.3
 
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
