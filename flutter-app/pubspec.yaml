@@ -11,16 +11,16 @@ dependencies:
     sdk: flutter
   
   # BLE通信ライブラリ
-  flutter_blue_plus: ^2.3.16
+  flutter_blue_plus: ^2.3.17
   
   # BLE Peripheral（送信）機能
-  flutter_ble_peripheral: ^3.2.0
+  flutter_ble_peripheral: ^3.2.2
   
   # HTTP通信
-  http: ^1.6.0
+  http: ^1.7.0
   
   # 状態管理
-  provider: ^6.1.1
+  provider: ^6.1.6
   
   # 権限管理
   permission_handler: ^13.1.1
